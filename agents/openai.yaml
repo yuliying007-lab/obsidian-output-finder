@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Output Finder"
+  short_description: "Find and reuse archived Codex outputs in Obsidian vaults."
+  default_prompt: "Use $obsidian-output-finder to find the Codex output I archived in Obsidian and continue from it."
